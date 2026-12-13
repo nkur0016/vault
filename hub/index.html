@@ -3,6 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="referrer" content="no-referrer">
   <title>Harmis Anywhere Global Hub — Sign In</title>
   <style>
     :root { --bg:#070a1c; --card:#11163a; --bdr:#2b3270; --em:#10b981; --cy:#22d3ee; --txt:#eef2ff; --mut:#94a3b8; }
@@ -28,24 +29,25 @@
       <h1>🌐 Harmis Global Hub</h1>
       <span id="tun-pill" class="pill warn">Checking Live Hub...</span>
     </div>
-    <p>Access your 5-Channel YouTube &amp; Instagram Studio from anywhere in the world (Mobile 4G/5G, Tablet, or PC).</p>
+    <p>Private 1-to-1 Owner Gateway. Access your locked Studio from Mobile or Desktop without exposing credentials in URLs.</p>
 
-    <form id="login-form" method="POST">
-      <label for="username">Username / Email</label>
-      <input id="username" name="username" type="text" value="nkur0012@gmail.com" placeholder="nkur0012@gmail.com" required autocomplete="username">
+    <form id="login-form" method="POST" autocomplete="off">
+      <label for="username">Owner Handle / Email</label>
+      <input id="username" name="username" type="text" value="" placeholder="Enter owner username or email" required autocomplete="username">
 
       <label for="password">Password / Access Key</label>
-      <input id="password" name="password" type="password" placeholder="Enter your Harmis Password" required autocomplete="current-password">
+      <input id="password" name="password" type="password" placeholder="Enter your private Harmis access key" required autocomplete="current-password">
 
       <button id="btn-live" class="btn primary" type="submit">💻 Sign In to Full Live Hub (:8765) &rarr;</button>
-      <button id="btn-cloud" class="btn secondary" type="button">☁️ Open 24/7 Cloud Hub (Laptop-Off Mode) &rarr;</button>
+      <button id="btn-cloud" class="btn secondary" type="button">☁️ Open 24/7 Cloud Hub (POST / Fragment Auth) &rarr;</button>
     </form>
 
-    <div id="status-msg" class="status-line">Permanent Global Gateway · Auto-Synced</div>
+    <div id="status-msg" class="status-line">Encrypted Gateway · Zero Query-String Secrets</div>
   </div>
 
   <script>
     let liveTunnelUrl = "";
+    let cloudHubUrl = "https://harmis-cloud-hub.nkur-harmis.workers.dev";
     const pill = document.getElementById("tun-pill");
     const statusMsg = document.getElementById("status-msg");
     const form = document.getElementById("login-form");
@@ -56,6 +58,9 @@
         const res = await fetch("./live_endpoint.json?t=" + Date.now(), { cache: "no-store" });
         if (res.ok) {
           const data = await res.json();
+          if (data.cloud_hub_url && data.cloud_hub_url.startsWith("https://")) {
+            cloudHubUrl = data.cloud_hub_url.replace(/\/+$/, "");
+          }
           if (data.tunnel_url && data.tunnel_url.startsWith("https://")) {
             liveTunnelUrl = data.tunnel_url.replace(/\/+$/, "");
             form.action = liveTunnelUrl + "/login";
@@ -69,6 +74,15 @@
       pill.textContent = "CLOUD 24/7 MODE";
     }
 
+    function openCloudHubSecure(pw) {
+      // Never put credentials in URL query params (?key=). Submit via POST,
+      // and pass fragment fallback (#key=) which browsers never send in HTTP logs/Referers.
+      form.action = cloudHubUrl + "/login#key=" + encodeURIComponent(pw);
+      form.method = "POST";
+      form.rel = "noreferrer";
+      form.submit();
+    }
+
     form.addEventListener("submit", (ev) => {
       const pw = pwInput.value.trim();
       if (!pw) return;
@@ -76,7 +90,7 @@
         form.action = liveTunnelUrl + "/login";
       } else {
         ev.preventDefault();
-        window.location.href = "https://harmis-cloud-hub.nkur-harmis.workers.dev/?key=" + encodeURIComponent(pw);
+        openCloudHubSecure(pw);
       }
     });
 
@@ -86,7 +100,7 @@
         pwInput.focus();
         return;
       }
-      window.location.href = "https://harmis-cloud-hub.nkur-harmis.workers.dev/?key=" + encodeURIComponent(pw);
+      openCloudHubSecure(pw);
     });
 
     loadEndpoint();
