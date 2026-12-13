@@ -2,17 +2,136 @@
   "youtube": "https://www.youtube.com/channel/UC1KiVEq_2by7V091FpUNBbA",
   "drops": [
     {
+      "id": "why-100b-cloud-credits-lock-startups-into-75-mar",
+      "channel": "Paisa & Economics Lab",
+      "keyword": "ECON",
+      "date": "13 Dec 2026",
+      "category": "IN/US · Paisa & Economics Lab",
+      "title": "Why $100B Cloud Credits Lock Startups Into 75% Margin Traps",
+      "summary": "Primary-source engineering & data breakdown for: Why $100B Cloud Credits Lock Startups Into 75% Margin Traps",
+      "steps": [
+        "Benchmark baseline unit margins & fixed cost ratios for: Why $100B Cloud Credits Lock Startups Into 75% Margin Traps",
+        "Cross-verify public filings and regulatory data directly at https://www.sec.gov/edgar/searchedgar/companysearch",
+        "Replace recurring wrapper spend with locked low-overhead compounding systems"
+      ],
+      "url": "guides/why-100b-cloud-credits-lock-startups-into-75-mar.html",
+      "cta": "Open Verified Blueprint ->",
+      "note": "Free Verified Research · @PaisaBlueprintIN"
+    },
+    {
+      "id": "why-human-knees-fail-faster-than-any-primate",
+      "channel": "3D Curiosity Lab",
+      "keyword": "3D",
+      "date": "13 Dec 2026",
+      "category": "Global · 3D Curiosity Lab",
+      "title": "Why Human Knees Fail Faster Than Any Primate",
+      "summary": "Primary-source engineering & data breakdown for: Why Human Knees Fail Faster Than Any Primate",
+      "steps": [
+        "Break down the core physical or engineering mechanism behind: Why Human Knees Fail Faster Than Any Primate",
+        "Validate key numbers directly against primary measurements at https://www.nature.com/",
+        "Apply the verified design pattern into your production workflow"
+      ],
+      "url": "guides/why-human-knees-fail-faster-than-any-primate.html",
+      "cta": "Open Verified Blueprint ->",
+      "note": "Free Verified Research · @3DVigyanLab"
+    },
+    {
+      "id": "how-prompt-caching-cuts-llm-token-bills-80",
+      "channel": "AI Systems Lab",
+      "keyword": "STACK",
+      "date": "13 Dec 2026",
+      "category": "US/IN · AI Systems Lab",
+      "title": "How Prompt Caching Cuts LLM Token Bills 80%",
+      "summary": "Primary-source engineering & data breakdown for: How Prompt Caching Cuts LLM Token Bills 80%",
+      "steps": [
+        "Measure production token latency and deterministic schema checks for: How Prompt Caching Cuts LLM Token Bills 80%",
+        "Inspect primary release documentation & benchmarks at https://ai.google.dev/gemini-api/docs/caching",
+        "Deploy automated pre-release QA gates before scaling cloud automation"
+      ],
+      "url": "guides/how-prompt-caching-cuts-llm-token-bills-80.html",
+      "cta": "Open Verified Blueprint ->",
+      "note": "Free Verified Research · @AISystemsLabHQ"
+    },
+    {
+      "id": "1971-vizag-ration-decoy-that-sank-pns-ghazi",
+      "channel": "Cyber Shield Lab",
+      "keyword": "SAFE",
+      "date": "13 Dec 2026",
+      "category": "IN/Global · Cyber Shield Lab",
+      "title": "1971 Vizag Ration Decoy That Sank PNS Ghazi",
+      "summary": "Primary-source engineering & data breakdown for: 1971 Vizag Ration Decoy That Sank PNS Ghazi",
+      "steps": [
+        "Review official incident timeline & attack surface for: 1971 Vizag Ration Decoy That Sank PNS Ghazi",
+        "Confirm active security advisories directly via https://www.mod.gov.in/",
+        "Enable offline multi-factor & safe-word verification across all critical accounts"
+      ],
+      "url": "guides/1971-vizag-ration-decoy-that-sank-pns-ghazi.html",
+      "cta": "Open Verified Blueprint ->",
+      "note": "Free Verified Research · @CyberShieldIN"
+    },
+    {
+      "id": "sim-signal-sos-3-min-bank-drain-scam-shield",
+      "channel": "Cyber Shield Lab",
+      "keyword": "SAFE",
+      "date": "13 Dec 2026",
+      "category": "IN/Global · Cyber Shield Lab",
+      "title": "SIM Signal SOS? 3-Min Bank Drain Scam Shield",
+      "summary": "Primary-source engineering & data breakdown for: SIM Signal SOS? 3-Min Bank Drain Scam Shield",
+      "steps": [
+        "Review official incident timeline & attack surface for: SIM Signal SOS? 3-Min Bank Drain Scam Shield",
+        "Confirm active security advisories directly via https://www.cert-in.org.in/",
+        "Enable offline multi-factor & safe-word verification across all critical accounts"
+      ],
+      "url": "guides/sim-signal-sos-3-min-bank-drain-scam-shield.html",
+      "cta": "Open Verified Blueprint ->",
+      "note": "Free Verified Research · @CyberShieldIN"
+    },
+    {
+      "id": "dmart-zero-ad-secret-sasta-kaise-bechta-hai",
+      "channel": "Paisa & Economics Lab",
+      "keyword": "ECON",
+      "date": "13 Dec 2026",
+      "category": "IN/US · Paisa & Economics Lab",
+      "title": "DMart Zero-Ad Secret: Sasta Kaise Bechta Hai?",
+      "summary": "Primary-source engineering & data breakdown for: DMart Zero-Ad Secret: Sasta Kaise Bechta Hai?",
+      "steps": [
+        "Benchmark baseline unit margins & fixed cost ratios for: DMart Zero-Ad Secret: Sasta Kaise Bechta Hai?",
+        "Cross-verify public filings and regulatory data directly at https://www.bseindia.com/",
+        "Replace recurring wrapper spend with locked low-overhead compounding systems"
+      ],
+      "url": "guides/dmart-zero-ad-secret-sasta-kaise-bechta-hai.html",
+      "cta": "Open Verified Blueprint ->",
+      "note": "Free Verified Research · @PaisaBlueprintIN"
+    },
+    {
+      "id": "0-local-ai-agent-saves-16-000-mo-api-bill",
+      "channel": "AI Systems Lab",
+      "keyword": "STACK",
+      "date": "13 Dec 2026",
+      "category": "US/IN · AI Systems Lab",
+      "title": "₹0 Local AI Agent Saves ₹16,000/Mo API Bill",
+      "summary": "Primary-source engineering & data breakdown for: ₹0 Local AI Agent Saves ₹16,000/Mo API Bill",
+      "steps": [
+        "Measure production token latency and deterministic schema checks for: ₹0 Local AI Agent Saves ₹16,000/Mo API Bill",
+        "Inspect primary release documentation & benchmarks at https://ollama.com/library",
+        "Deploy automated pre-release QA gates before scaling cloud automation"
+      ],
+      "url": "guides/0-local-ai-agent-saves-16-000-mo-api-bill.html",
+      "cta": "Open Verified Blueprint ->",
+      "note": "Free Verified Research · @AISystemsLabHQ"
+    },
+    {
       "id": "in3-s3_quick-commerce-10-minute-delivery",
       "channel": "Paisa Blueprint",
       "keyword": "CASE",
       "date": "29 Nov 2026",
       "category": "IN · Paisa Blueprint",
       "title": "Quick Commerce 10-Minute Delivery Dark Stores Ka Real Unit Economics Math (PDF)",
-      "summary": "Verified 4-Page Quick-Action Blueprint — Paisa Blueprint",
+      "summary": "Primary-source breakdown & verified checklist — Paisa Blueprint",
       "steps": [
-        "Audit your current setup",
-        "Apply the 3-step mechanism",
-        "Verify & automate daily"
+        "Benchmark baseline unit margins & fixed cost ratios for: Quick Commerce 10-Minute Delivery Dark Stores Ka Real Unit Economics Math (PDF)",
+        "Cross-verify public filings and regulatory data directly at https://nkur0016.github.io/vault/guides/in3_s3_quick-commerce-10-minute-delivery.pdf",
+        "Replace recurring wrapper spend with locked low-overhead compounding systems"
       ],
       "url": "guides/in3_s3_quick-commerce-10-minute-delivery.pdf",
       "cta": "Open Free Guide (PDF) ->",
@@ -25,11 +144,11 @@
       "date": "29 Nov 2026",
       "category": "IN · Paisa Blueprint",
       "title": "Amul Cooperative Model: Kaise Ek Chhote Gaon Ne World's Largest Dairy Brand Banaya (PDF)",
-      "summary": "Verified 4-Page Quick-Action Blueprint — Paisa Blueprint",
+      "summary": "Primary-source breakdown & verified checklist — Paisa Blueprint",
       "steps": [
-        "Audit your current setup",
-        "Apply the 3-step mechanism",
-        "Verify & automate daily"
+        "Benchmark baseline unit margins & fixed cost ratios for: Amul Cooperative Model: Kaise Ek Chhote Gaon Ne World's Largest Dairy Brand Banaya (PDF)",
+        "Cross-verify public filings and regulatory data directly at https://nkur0016.github.io/vault/guides/in3_s2_amul-cooperative-model-kaise-ek-ch.pdf",
+        "Replace recurring wrapper spend with locked low-overhead compounding systems"
       ],
       "url": "guides/in3_s2_amul-cooperative-model-kaise-ek-ch.pdf",
       "cta": "Open Free Guide (PDF) ->",
@@ -42,11 +161,11 @@
       "date": "29 Nov 2026",
       "category": "IN · 3D Vigyan Lab",
       "title": "Bullet Train 320 km/h Par Bhi Patari Se Kyun Nahi Utarti (Conical Wheel Physics) (PDF)",
-      "summary": "Verified 4-Page Quick-Action Blueprint — 3D Vigyan Lab",
+      "summary": "Primary-source breakdown & verified checklist — 3D Vigyan Lab",
       "steps": [
-        "Audit your current setup",
-        "Apply the 3-step mechanism",
-        "Verify & automate daily"
+        "Break down the core physical or engineering mechanism behind: Bullet Train 320 km/h Par Bhi Patari Se Kyun Nahi Utarti (Conical Wheel Physics) (PDF)",
+        "Validate key numbers directly against primary measurements at https://nkur0016.github.io/vault/guides/in5_s2_bullet-train-320-km-h-par-bhi-pata.pdf",
+        "Apply the verified design pattern into your production workflow"
       ],
       "url": "guides/in5_s2_bullet-train-320-km-h-par-bhi-pata.pdf",
       "cta": "Open Free Guide (PDF) ->",
@@ -59,11 +178,11 @@
       "date": "29 Nov 2026",
       "category": "IN · Bharat Itihas Lab",
       "title": "4,500 Saal Pehle Indus Valley Mein Underground Flush Drainage Kaise Bana Tha (PDF)",
-      "summary": "Verified 4-Page Quick-Action Blueprint — Bharat Itihas Lab",
+      "summary": "Primary-source breakdown & verified checklist — Bharat Itihas Lab",
       "steps": [
-        "Audit your current setup",
-        "Apply the 3-step mechanism",
-        "Verify & automate daily"
+        "Review official incident timeline & attack surface for: 4,500 Saal Pehle Indus Valley Mein Underground Flush Drainage Kaise Bana Tha (PDF)",
+        "Confirm active security advisories directly via https://nkur0016.github.io/vault/guides/in4_s1_4-500-saal-pehle-indus-valley-mein.pdf",
+        "Enable offline multi-factor & safe-word verification across all critical accounts"
       ],
       "url": "guides/in4_s1_4-500-saal-pehle-indus-valley-mein.pdf",
       "cta": "Open Free Guide (PDF) ->",
@@ -76,11 +195,11 @@
       "date": "29 Nov 2026",
       "category": "IN · Paisa Blueprint",
       "title": "DMart Bina Heavy Ads Ke Har Product Sabse Sasta Kaise Bechta Hai (3 Business Secrets) (PDF)",
-      "summary": "Verified 4-Page Quick-Action Blueprint — Paisa Blueprint",
+      "summary": "Primary-source breakdown & verified checklist — Paisa Blueprint",
       "steps": [
-        "Audit your current setup",
-        "Apply the 3-step mechanism",
-        "Verify & automate daily"
+        "Benchmark baseline unit margins & fixed cost ratios for: DMart Bina Heavy Ads Ke Har Product Sabse Sasta Kaise Bechta Hai (3 Business Secrets) (PDF)",
+        "Cross-verify public filings and regulatory data directly at https://nkur0016.github.io/vault/guides/in3_s1_dmart-bina-heavy-ads-ke-har-produc.pdf",
+        "Replace recurring wrapper spend with locked low-overhead compounding systems"
       ],
       "url": "guides/in3_s1_dmart-bina-heavy-ads-ke-har-produc.pdf",
       "cta": "Open Free Guide (PDF) ->",
@@ -93,11 +212,11 @@
       "date": "29 Nov 2026",
       "category": "IN · Cyber Shield India",
       "title": "3 Second Ki Voice Clip Se AI Clone Call Scam Kaise Hota Hai — 3 Instant Checks (PDF)",
-      "summary": "Verified 4-Page Quick-Action Blueprint — Cyber Shield India",
+      "summary": "Primary-source breakdown & verified checklist — Cyber Shield India",
       "steps": [
-        "Audit your current setup",
-        "Apply the 3-step mechanism",
-        "Verify & automate daily"
+        "Review official incident timeline & attack surface for: 3 Second Ki Voice Clip Se AI Clone Call Scam Kaise Hota Hai — 3 Instant Checks (PDF)",
+        "Confirm active security advisories directly via https://nkur0016.github.io/vault/guides/in2_s1_3-second-ki-voice-clip-se-ai-clone.pdf",
+        "Enable offline multi-factor & safe-word verification across all critical accounts"
       ],
       "url": "guides/in2_s1_3-second-ki-voice-clip-se-ai-clone.pdf",
       "cta": "Open Free Guide (PDF) ->",
@@ -274,11 +393,11 @@
       "date": "22 Nov 2026",
       "category": "IN · 3D Vigyan Lab",
       "title": "Jet Engine Ke Andar Hawa Ko 1,500°C Par Kaise Burn Kiya Jata Hai (3D Cutaway) (PDF)",
-      "summary": "Verified 4-Page Quick-Action Blueprint — 3D Vigyan Lab",
+      "summary": "Primary-source breakdown & verified checklist — 3D Vigyan Lab",
       "steps": [
-        "Audit your current setup",
-        "Apply the 3-step mechanism",
-        "Verify & automate daily"
+        "Break down the core physical or engineering mechanism behind: Jet Engine Ke Andar Hawa Ko 1,500°C Par Kaise Burn Kiya Jata Hai (3D Cutaway) (PDF)",
+        "Validate key numbers directly against primary measurements at https://nkur0016.github.io/vault/guides/in5_s1_jet-engine-ke-andar-hawa-ko-1-500.pdf",
+        "Apply the verified design pattern into your production workflow"
       ],
       "url": "guides/in5_s1_jet-engine-ke-andar-hawa-ko-1-500.pdf",
       "cta": "Open Free Guide (PDF) ->",
@@ -291,11 +410,11 @@
       "date": "22 Nov 2026",
       "category": "IN · NeuralVortex AI",
       "title": "₹10,000 Ka AI Bill ₹0 Kaise Karein — 4 Official Free Google AI Tools (PDF)",
-      "summary": "Verified 4-Page Quick-Action Blueprint — NeuralVortex AI",
+      "summary": "Primary-source breakdown & verified checklist — NeuralVortex AI",
       "steps": [
-        "Audit your current setup",
-        "Apply the 3-step mechanism",
-        "Verify & automate daily"
+        "Measure production token latency and deterministic schema checks for: ₹10,000 Ka AI Bill ₹0 Kaise Karein — 4 Official Free Google AI Tools (PDF)",
+        "Inspect primary release documentation & benchmarks at https://nkur0016.github.io/vault/guides/in1_s1_10-000-ka-ai-bill-0-kaise-karein-4.pdf",
+        "Deploy automated pre-release QA gates before scaling cloud automation"
       ],
       "url": "guides/in1_s1_10-000-ka-ai-bill-0-kaise-karein-4.pdf",
       "cta": "Open Free Guide (PDF) ->",

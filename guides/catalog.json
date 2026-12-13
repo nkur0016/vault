@@ -1,7 +1,70 @@
 {
-  "count": 132,
+  "count": 107,
   "default_vault_url": "https://nkur0016.github.io/vault/",
   "entries": [
+    {
+      "key": "drop:why-100b-cloud-credits-lock-startups-into-75-mar",
+      "slug": "why-100b-cloud-credits-lock-startups-into-75-mar",
+      "title": "Why $100B Cloud Credits Lock Startups Into 75% Margin Traps",
+      "cta_keyword": "ECON",
+      "primary_url": "https://nkur0016.github.io/vault/guides/why-100b-cloud-credits-lock-startups-into-75-mar.html",
+      "details": "Primary-source engineering & data breakdown for: Why $100B Cloud Credits Lock Startups Into 75% Margin Traps — 1) Benchmark baseline unit margins & fixed cost ratios for: Why $100B Cloud Credits Lock Startups Into 75% Margin Traps | 2) Cross-verify public filings and regulatory data directly at https://www.sec.gov/edgar/searchedgar/companysearch | 3) Replace recurring wrapper spend with locked low-overhead compounding systems",
+      "channel": "Paisa & Economics Lab"
+    },
+    {
+      "key": "drop:why-human-knees-fail-faster-than-any-primate",
+      "slug": "why-human-knees-fail-faster-than-any-primate",
+      "title": "Why Human Knees Fail Faster Than Any Primate",
+      "cta_keyword": "3D",
+      "primary_url": "https://nkur0016.github.io/vault/guides/why-human-knees-fail-faster-than-any-primate.html",
+      "details": "Primary-source engineering & data breakdown for: Why Human Knees Fail Faster Than Any Primate — 1) Break down the core physical or engineering mechanism behind: Why Human Knees Fail Faster Than Any Primate | 2) Validate key numbers directly against primary measurements at https://www.nature.com/ | 3) Apply the verified design pattern into your production workflow",
+      "channel": "3D Curiosity Lab"
+    },
+    {
+      "key": "drop:how-prompt-caching-cuts-llm-token-bills-80",
+      "slug": "how-prompt-caching-cuts-llm-token-bills-80",
+      "title": "How Prompt Caching Cuts LLM Token Bills 80%",
+      "cta_keyword": "STACK",
+      "primary_url": "https://nkur0016.github.io/vault/guides/how-prompt-caching-cuts-llm-token-bills-80.html",
+      "details": "Primary-source engineering & data breakdown for: How Prompt Caching Cuts LLM Token Bills 80% — 1) Measure production token latency and deterministic schema checks for: How Prompt Caching Cuts LLM Token Bills 80% | 2) Inspect primary release documentation & benchmarks at https://ai.google.dev/gemini-api/docs/caching | 3) Deploy automated pre-release QA gates before scaling cloud automation",
+      "channel": "AI Systems Lab"
+    },
+    {
+      "key": "drop:1971-vizag-ration-decoy-that-sank-pns-ghazi",
+      "slug": "1971-vizag-ration-decoy-that-sank-pns-ghazi",
+      "title": "1971 Vizag Ration Decoy That Sank PNS Ghazi",
+      "cta_keyword": "SAFE",
+      "primary_url": "https://nkur0016.github.io/vault/guides/1971-vizag-ration-decoy-that-sank-pns-ghazi.html",
+      "details": "Primary-source engineering & data breakdown for: 1971 Vizag Ration Decoy That Sank PNS Ghazi — 1) Review official incident timeline & attack surface for: 1971 Vizag Ration Decoy That Sank PNS Ghazi | 2) Confirm active security advisories directly via https://www.mod.gov.in/ | 3) Enable offline multi-factor & safe-word verification across all critical accounts",
+      "channel": "Cyber Shield Lab"
+    },
+    {
+      "key": "drop:sim-signal-sos-3-min-bank-drain-scam-shield",
+      "slug": "sim-signal-sos-3-min-bank-drain-scam-shield",
+      "title": "SIM Signal SOS? 3-Min Bank Drain Scam Shield",
+      "cta_keyword": "SAFE",
+      "primary_url": "https://nkur0016.github.io/vault/guides/sim-signal-sos-3-min-bank-drain-scam-shield.html",
+      "details": "Primary-source engineering & data breakdown for: SIM Signal SOS? 3-Min Bank Drain Scam Shield — 1) Review official incident timeline & attack surface for: SIM Signal SOS? 3-Min Bank Drain Scam Shield | 2) Confirm active security advisories directly via https://www.cert-in.org.in/ | 3) Enable offline multi-factor & safe-word verification across all critical accounts",
+      "channel": "Cyber Shield Lab"
+    },
+    {
+      "key": "drop:dmart-zero-ad-secret-sasta-kaise-bechta-hai",
+      "slug": "dmart-zero-ad-secret-sasta-kaise-bechta-hai",
+      "title": "DMart Zero-Ad Secret: Sasta Kaise Bechta Hai?",
+      "cta_keyword": "ECON",
+      "primary_url": "https://nkur0016.github.io/vault/guides/dmart-zero-ad-secret-sasta-kaise-bechta-hai.html",
+      "details": "Primary-source engineering & data breakdown for: DMart Zero-Ad Secret: Sasta Kaise Bechta Hai? — 1) Benchmark baseline unit margins & fixed cost ratios for: DMart Zero-Ad Secret: Sasta Kaise Bechta Hai? | 2) Cross-verify public filings and regulatory data directly at https://www.bseindia.com/ | 3) Replace recurring wrapper spend with locked low-overhead compounding systems",
+      "channel": "Paisa & Economics Lab"
+    },
+    {
+      "key": "drop:0-local-ai-agent-saves-16-000-mo-api-bill",
+      "slug": "0-local-ai-agent-saves-16-000-mo-api-bill",
+      "title": "₹0 Local AI Agent Saves ₹16,000/Mo API Bill",
+      "cta_keyword": "STACK",
+      "primary_url": "https://nkur0016.github.io/vault/guides/0-local-ai-agent-saves-16-000-mo-api-bill.html",
+      "details": "Primary-source engineering & data breakdown for: ₹0 Local AI Agent Saves ₹16,000/Mo API Bill — 1) Measure production token latency and deterministic schema checks for: ₹0 Local AI Agent Saves ₹16,000/Mo API Bill | 2) Inspect primary release documentation & benchmarks at https://ollama.com/library | 3) Deploy automated pre-release QA gates before scaling cloud automation",
+      "channel": "AI Systems Lab"
+    },
     {
       "key": "pack:BUILD",
       "slug": "build",
@@ -170,7 +233,7 @@
       "title": "Quick Commerce 10-Minute Delivery Dark Stores Ka Real Unit Economics Math (PDF)",
       "cta_keyword": "CASE",
       "primary_url": "https://nkur0016.github.io/vault/guides/in3_s3_quick-commerce-10-minute-delivery.pdf",
-      "details": "Verified 4-Page Quick-Action Blueprint — Paisa Blueprint — 1) Audit your current setup | 2) Apply the 3-step mechanism | 3) Verify & automate daily",
+      "details": "Verified Blueprint: 1) Benchmark baseline unit margins & fixed cost ratios for: Quick Commerce 10-Minute Delivery Dark Stores Ka Real Unit Economics Math (PDF) | 2) Cross-verify public filings and regulatory data directly at https://nkur0016.github.io/vault/guides/in3_s3_quick-commerce-10-minute-delivery.pdf | 3) Replace recurring wrapper spend with locked low-overhead compounding systems",
       "channel": "Paisa Blueprint"
     },
     {
@@ -179,7 +242,7 @@
       "title": "Amul Cooperative Model: Kaise Ek Chhote Gaon Ne World's Largest Dairy Brand Banaya (PDF)",
       "cta_keyword": "CASE",
       "primary_url": "https://nkur0016.github.io/vault/guides/in3_s2_amul-cooperative-model-kaise-ek-ch.pdf",
-      "details": "Verified 4-Page Quick-Action Blueprint — Paisa Blueprint — 1) Audit your current setup | 2) Apply the 3-step mechanism | 3) Verify & automate daily",
+      "details": "Verified Blueprint: 1) Benchmark baseline unit margins & fixed cost ratios for: Amul Cooperative Model: Kaise Ek Chhote Gaon Ne World's Largest Dairy Brand Banaya (PDF) | 2) Cross-verify public filings and regulatory data directly at https://nkur0016.github.io/vault/guides/in3_s2_amul-cooperative-model-kaise-ek-ch.pdf | 3) Replace recurring wrapper spend with locked low-overhead compounding systems",
       "channel": "Paisa Blueprint"
     },
     {
@@ -188,7 +251,7 @@
       "title": "Bullet Train 320 km/h Par Bhi Patari Se Kyun Nahi Utarti (Conical Wheel Physics) (PDF)",
       "cta_keyword": "3D",
       "primary_url": "https://nkur0016.github.io/vault/guides/in5_s2_bullet-train-320-km-h-par-bhi-pata.pdf",
-      "details": "Verified 4-Page Quick-Action Blueprint — 3D Vigyan Lab — 1) Audit your current setup | 2) Apply the 3-step mechanism | 3) Verify & automate daily",
+      "details": "Verified Blueprint: 1) Break down the core physical or engineering mechanism behind: Bullet Train 320 km/h Par Bhi Patari Se Kyun Nahi Utarti (Conical Wheel Physics) (PDF) | 2) Validate key numbers directly against primary measurements at https://nkur0016.github.io/vault/guides/in5_s2_bullet-train-320-km-h-par-bhi-pata.pdf | 3) Apply the verified design pattern into your production workflow",
       "channel": "3D Vigyan Lab"
     },
     {
@@ -197,7 +260,7 @@
       "title": "4,500 Saal Pehle Indus Valley Mein Underground Flush Drainage Kaise Bana Tha (PDF)",
       "cta_keyword": "HISTORY",
       "primary_url": "https://nkur0016.github.io/vault/guides/in4_s1_4-500-saal-pehle-indus-valley-mein.pdf",
-      "details": "Verified 4-Page Quick-Action Blueprint — Bharat Itihas Lab — 1) Audit your current setup | 2) Apply the 3-step mechanism | 3) Verify & automate daily",
+      "details": "Verified Blueprint: 1) Review official incident timeline & attack surface for: 4,500 Saal Pehle Indus Valley Mein Underground Flush Drainage Kaise Bana Tha (PDF) | 2) Confirm active security advisories directly via https://nkur0016.github.io/vault/guides/in4_s1_4-500-saal-pehle-indus-valley-mein.pdf | 3) Enable offline multi-factor & safe-word verification across all critical accounts",
       "channel": "Bharat Itihas Lab"
     },
     {
@@ -206,7 +269,7 @@
       "title": "DMart Bina Heavy Ads Ke Har Product Sabse Sasta Kaise Bechta Hai (3 Business Secrets) (PDF)",
       "cta_keyword": "CASE",
       "primary_url": "https://nkur0016.github.io/vault/guides/in3_s1_dmart-bina-heavy-ads-ke-har-produc.pdf",
-      "details": "Verified 4-Page Quick-Action Blueprint — Paisa Blueprint — 1) Audit your current setup | 2) Apply the 3-step mechanism | 3) Verify & automate daily",
+      "details": "Verified Blueprint: 1) Benchmark baseline unit margins & fixed cost ratios for: DMart Bina Heavy Ads Ke Har Product Sabse Sasta Kaise Bechta Hai (3 Business Secrets) (PDF) | 2) Cross-verify public filings and regulatory data directly at https://nkur0016.github.io/vault/guides/in3_s1_dmart-bina-heavy-ads-ke-har-produc.pdf | 3) Replace recurring wrapper spend with locked low-overhead compounding systems",
       "channel": "Paisa Blueprint"
     },
     {
@@ -215,7 +278,7 @@
       "title": "3 Second Ki Voice Clip Se AI Clone Call Scam Kaise Hota Hai — 3 Instant Checks (PDF)",
       "cta_keyword": "SAFE",
       "primary_url": "https://nkur0016.github.io/vault/guides/in2_s1_3-second-ki-voice-clip-se-ai-clone.pdf",
-      "details": "Verified 4-Page Quick-Action Blueprint — Cyber Shield India — 1) Audit your current setup | 2) Apply the 3-step mechanism | 3) Verify & automate daily",
+      "details": "Verified Blueprint: 1) Review official incident timeline & attack surface for: 3 Second Ki Voice Clip Se AI Clone Call Scam Kaise Hota Hai — 3 Instant Checks (PDF) | 2) Confirm active security advisories directly via https://nkur0016.github.io/vault/guides/in2_s1_3-second-ki-voice-clip-se-ai-clone.pdf | 3) Enable offline multi-factor & safe-word verification across all critical accounts",
       "channel": "Cyber Shield India"
     },
     {
@@ -314,7 +377,7 @@
       "title": "Jet Engine Ke Andar Hawa Ko 1,500°C Par Kaise Burn Kiya Jata Hai (3D Cutaway) (PDF)",
       "cta_keyword": "3D",
       "primary_url": "https://nkur0016.github.io/vault/guides/in5_s1_jet-engine-ke-andar-hawa-ko-1-500.pdf",
-      "details": "Verified 4-Page Quick-Action Blueprint — 3D Vigyan Lab — 1) Audit your current setup | 2) Apply the 3-step mechanism | 3) Verify & automate daily",
+      "details": "Verified Blueprint: 1) Break down the core physical or engineering mechanism behind: Jet Engine Ke Andar Hawa Ko 1,500°C Par Kaise Burn Kiya Jata Hai (3D Cutaway) (PDF) | 2) Validate key numbers directly against primary measurements at https://nkur0016.github.io/vault/guides/in5_s1_jet-engine-ke-andar-hawa-ko-1-500.pdf | 3) Apply the verified design pattern into your production workflow",
       "channel": "3D Vigyan Lab"
     },
     {
@@ -323,7 +386,7 @@
       "title": "₹10,000 Ka AI Bill ₹0 Kaise Karein — 4 Official Free Google AI Tools (PDF)",
       "cta_keyword": "AI",
       "primary_url": "https://nkur0016.github.io/vault/guides/in1_s1_10-000-ka-ai-bill-0-kaise-karein-4.pdf",
-      "details": "Verified 4-Page Quick-Action Blueprint — NeuralVortex AI — 1) Audit your current setup | 2) Apply the 3-step mechanism | 3) Verify & automate daily",
+      "details": "Verified Blueprint: 1) Measure production token latency and deterministic schema checks for: ₹10,000 Ka AI Bill ₹0 Kaise Karein — 4 Official Free Google AI Tools (PDF) | 2) Inspect primary release documentation & benchmarks at https://nkur0016.github.io/vault/guides/in1_s1_10-000-ka-ai-bill-0-kaise-karein-4.pdf | 3) Deploy automated pre-release QA gates before scaling cloud automation",
       "channel": "NeuralVortex AI"
     },
     {
@@ -494,7 +557,7 @@
       "title": "Surviving the Beast: Early Humans vs. Giant Predators",
       "cta_keyword": "",
       "primary_url": "",
-      "details": "",
+      "details": "Verified Blueprint: 1) Measure production token latency and deterministic schema checks for: Surviving the Beast: Early Humans vs. Giant Predators | 2) Inspect primary release documentation & benchmarks at https://nkur0016.github.io/vault/ | 3) Deploy automated pre-release QA gates before scaling cloud automation",
       "channel": "network"
     },
     {
@@ -503,7 +566,7 @@
       "title": "What Ancient Humans Did All Day Before Jobs",
       "cta_keyword": "",
       "primary_url": "",
-      "details": "",
+      "details": "Verified Blueprint: 1) Measure production token latency and deterministic schema checks for: What Ancient Humans Did All Day Before Jobs | 2) Inspect primary release documentation & benchmarks at https://nkur0016.github.io/vault/ | 3) Deploy automated pre-release QA gates before scaling cloud automation",
       "channel": "network"
     },
     {
@@ -512,7 +575,7 @@
       "title": "When Did Ancient Humans Start Smoking?",
       "cta_keyword": "",
       "primary_url": "",
-      "details": "",
+      "details": "Verified Blueprint: 1) Measure production token latency and deterministic schema checks for: When Did Ancient Humans Start Smoking? | 2) Inspect primary release documentation & benchmarks at https://nkur0016.github.io/vault/ | 3) Deploy automated pre-release QA gates before scaling cloud automation",
       "channel": "network"
     },
     {
@@ -530,7 +593,7 @@
       "title": "How Early Humans Beat Gigantic Predators",
       "cta_keyword": "",
       "primary_url": "",
-      "details": "",
+      "details": "Verified Blueprint: 1) Measure production token latency and deterministic schema checks for: How Early Humans Beat Gigantic Predators | 2) Inspect primary release documentation & benchmarks at https://nkur0016.github.io/vault/ | 3) Deploy automated pre-release QA gates before scaling cloud automation",
       "channel": "network"
     },
     {
@@ -557,7 +620,7 @@
       "title": "How Did Ancient Humans Survive -40°C Winters Without Heaters?",
       "cta_keyword": "",
       "primary_url": "",
-      "details": "",
+      "details": "Verified Blueprint: 1) Measure production token latency and deterministic schema checks for: How Did Ancient Humans Survive -40°C Winters Without Heaters? | 2) Inspect primary release documentation & benchmarks at https://nkur0016.github.io/vault/ | 3) Deploy automated pre-release QA gates before scaling cloud automation",
       "channel": "network"
     },
     {
@@ -566,7 +629,7 @@
       "title": "Why Ancient Humans Had Perfect Teeth (Without Toothbrushes)",
       "cta_keyword": "",
       "primary_url": "",
-      "details": "",
+      "details": "Verified Blueprint: 1) Measure production token latency and deterministic schema checks for: Why Ancient Humans Had Perfect Teeth (Without Toothbrushes) | 2) Inspect primary release documentation & benchmarks at https://nkur0016.github.io/vault/ | 3) Deploy automated pre-release QA gates before scaling cloud automation",
       "channel": "ch1_ancient_body"
     },
     {
@@ -575,7 +638,7 @@
       "title": "Why Humans Lost Their Fur While Every Other Ape Kept Theirs",
       "cta_keyword": "",
       "primary_url": "",
-      "details": "",
+      "details": "Verified Blueprint: 1) Measure production token latency and deterministic schema checks for: Why Humans Lost Their Fur While Every Other Ape Kept Theirs | 2) Inspect primary release documentation & benchmarks at https://nkur0016.github.io/vault/ | 3) Deploy automated pre-release QA gates before scaling cloud automation",
       "channel": "ch1_ancient_body"
     },
     {
@@ -611,7 +674,7 @@
       "title": "How 4 Official Free Google AI Tools Replace a $150/Month Stack",
       "cta_keyword": "GOOGLE",
       "primary_url": "https://nkur0016.github.io/vault/guides/google-free-ai-tools-2026.pdf",
-      "details": "How 4 Official Free Google AI Tools Replace a $150/Month Stack — an interactive documentary investigation by AI Systems Lab. CHAPTERS: 00:00 The $150/Month SaaS Trap & Zero-Dollar Alternative INTERACT",
+      "details": "Verified Blueprint: 1) Measure production token latency and deterministic schema checks for: How 4 Official Free Google AI Tools Replace a $150/Month Stack | 2) Inspect primary release documentation & benchmarks at https://nkur0016.github.io/vault/guides/google-free-ai-tools-2026.pdf | 3) Deploy automated pre-release QA gates before scaling cloud automation",
       "channel": "ch5_ai_saas_lab"
     },
     {
@@ -869,10 +932,10 @@
     {
       "key": "meta:day01_v5_opus_best",
       "slug": "day01_v5_opus_best",
-      "title": "day01_v5_opus_best",
+      "title": "Day01 V5 Opus Best",
       "cta_keyword": "GOOGLE",
       "primary_url": "",
-      "details": "",
+      "details": "Verified Blueprint: 1) Measure production token latency and deterministic schema checks for: Day01 V5 Opus Best | 2) Inspect primary release documentation & benchmarks at https://nkur0016.github.io/vault/ | 3) Deploy automated pre-release QA gates before scaling cloud automation",
       "channel": "network"
     },
     {
@@ -890,7 +953,7 @@
       "title": "₹25,000 Wali 3D Animated Agency Website 5 Min Mein FREE (GSAP + AI) #shorts",
       "cta_keyword": "DESIGN",
       "primary_url": "",
-      "details": "",
+      "details": "Verified Blueprint: 1) Break down the core physical or engineering mechanism behind: ₹25,000 Wali 3D Animated Agency Website 5 Min Mein FREE (GSAP + AI) #shorts | 2) Validate key numbers directly against primary measurements at https://nkur0016.github.io/vault/ | 3) Apply the verified design pattern into your production workflow",
       "channel": "network"
     },
     {
@@ -900,294 +963,6 @@
       "cta_keyword": "RESEARCH",
       "primary_url": "https://nkur0016.github.io/vault/guides/perplexity-deepseek-research-kit-2026.pdf",
       "details": "1) Google Scholar PDFs  2) DeepSeek R1 reasoning  3) NotebookLM page-verified citations (0 fake references).",
-      "channel": "network"
-    },
-    {
-      "key": "meta:20261122_carryislive_rvY2pK7ZI0w_303_carryminati-gta-hype",
-      "slug": "20261122_carryislive_rvY2pK7ZI0w_303_carryminati-gta-hype",
-      "title": "20261122_carryislive_rvY2pK7ZI0w_303_carryminati-gta-hype",
-      "cta_keyword": "MEIN",
-      "primary_url": "https://www.youtube.com/watch?v=rvY2pK7ZI0w",
-      "details": "CarryMinati (CarryisLive) goes wild playing GTA 6 for the very first time — wait till the climax reaction! GTA 6 mein Carry ka reaction 10/10 tha ya nahi? Comment mein apna verdict batao! ━━━━━━━━━━━━",
-      "channel": "network"
-    },
-    {
-      "key": "meta:20261122_carryislive_rvY2pK7ZI0w_303_chat-10-sec-ruk-gayi",
-      "slug": "20261122_carryislive_rvY2pK7ZI0w_303_chat-10-sec-ruk-gayi",
-      "title": "20261122_carryislive_rvY2pK7ZI0w_303_chat-10-sec-ruk-gayi",
-      "cta_keyword": "MEIN",
-      "primary_url": "https://www.youtube.com/watch?v=rvY2pK7ZI0w",
-      "details": "CarryMinati goes absolutely wild with excitement during his first-time playthrough of GTA 6, reacting to a pivotal in-game moment that left him speechless. Aapka kya reaction hota is moment pe? Commen",
-      "channel": "network"
-    },
-    {
-      "key": "meta:20261122_carryislive_rvY2pK7ZI0w_670_chat-10-sec-ruk-gayi",
-      "slug": "20261122_carryislive_rvY2pK7ZI0w_670_chat-10-sec-ruk-gayi",
-      "title": "20261122_carryislive_rvY2pK7ZI0w_670_chat-10-sec-ruk-gayi",
-      "cta_keyword": "MEIN",
-      "primary_url": "https://www.youtube.com/watch?v=rvY2pK7ZI0w",
-      "details": "Carry Minati's GTA 6 frustration escalates into an unhinged, hilarious rant that left his live audience speechless. Aapko kya laga, Carry ka reaction GTA 6 ke liye justified tha? Comment mein apna ver",
-      "channel": "network"
-    },
-    {
-      "key": "meta:20261123_carryislive_CNsD2wIlzwM_3263_carry-ke-gang-stats",
-      "slug": "20261123_carryislive_CNsD2wIlzwM_3263_carry-ke-gang-stats",
-      "title": "20261123_carryislive_CNsD2wIlzwM_3263_carry-ke-gang-stats",
-      "cta_keyword": "MEIN",
-      "primary_url": "https://www.youtube.com/watch?v=CNsD2wIlzwM",
-      "details": "CarryIsLive ke game mein yeh mysterious numbers kya secret code reveal kar rahe hain? Yeh numbers game ki kaun si strategy dikha rahe hain? Comment mein apna verdict batao! ━━━━━━━━━━━━━━━━━━━━━━━━━━━",
-      "channel": "network"
-    },
-    {
-      "key": "meta:20261123_jonathan_21E-aJKdp8o_4364_jonathan-ka-rage",
-      "slug": "20261123_jonathan_21E-aJKdp8o_4364_jonathan-ka-rage",
-      "title": "20261123_jonathan_21E-aJKdp8o_4364_jonathan-ka-rage",
-      "cta_keyword": "MEIN",
-      "primary_url": "https://www.youtube.com/watch?v=21E-aJKdp8o",
-      "details": "Jonathan Gaming shows an intense reaction during his BGMI livestream that gets the audience talking about his behavior. Jonathan ka yeh gussa ya reaction aapko kaisa laga? Kya aap bhi BGMI mein aise r",
-      "channel": "network"
-    },
-    {
-      "key": "meta:20261123_liveinsaan_QjbepgVChIA_3587_vice-city-hungama",
-      "slug": "20261123_liveinsaan_QjbepgVChIA_3587_vice-city-hungama",
-      "title": "20261123_liveinsaan_QjbepgVChIA_3587_vice-city-hungama",
-      "cta_keyword": "MEIN",
-      "primary_url": "https://www.youtube.com/watch?v=QjbepgVChIA",
-      "details": "Live Insaan GTA 6 trailer reaction mein kuch ajeeb bolte hue, jiske baad wo camera ki condition check karta hai. Live Insaan ne shuru mein kya bola tha, comments mein batao! Comment mein apna verdict ",
-      "channel": "network"
-    },
-    {
-      "key": "meta:20261123_liveinsaan_Rmnr5phNgGY_4148_sab-ek-peeche-pade",
-      "slug": "20261123_liveinsaan_Rmnr5phNgGY_4148_sab-ek-peeche-pade",
-      "title": "20261123_liveinsaan_Rmnr5phNgGY_4148_sab-ek-peeche-pade",
-      "cta_keyword": "MEIN",
-      "primary_url": "https://www.youtube.com/watch?v=Rmnr5phNgGY",
-      "details": "Live Insaan ka dramatic reaction during Among Us gameplay jab unhe lagta hai sab unhi ko target kar rahe hain. Among Us mein kya aapke saath bhi sab aise hi pad jaate hain? Batao apna experience! Comm",
-      "channel": "network"
-    },
-    {
-      "key": "meta:20261123_lolzzz_l3mCQQF_nJQ_4403_afghani-rotation-str",
-      "slug": "20261123_lolzzz_l3mCQQF_nJQ_4403_afghani-rotation-str",
-      "title": "20261123_lolzzz_l3mCQQF_nJQ_4403_afghani-rotation-str",
-      "cta_keyword": "MEIN",
-      "primary_url": "https://www.youtube.com/watch?v=l3mCQQF_nJQ",
-      "details": "LoLzZz Gaming apne squad ko ek unique 'Afghani rotation' strategy aur aggressive callouts ke saath T2 combat mein guide kar raha hai. Kya aap bhi competitive games mein aisi unique strategies use kart",
-      "channel": "network"
-    },
-    {
-      "key": "meta:20261123_lolzzz_UNZXyDuwWTU_4022_yeh-kya-bola",
-      "slug": "20261123_lolzzz_UNZXyDuwWTU_4022_yeh-kya-bola",
-      "title": "20261123_lolzzz_UNZXyDuwWTU_4022_yeh-kya-bola",
-      "cta_keyword": "MEIN",
-      "primary_url": "https://www.youtube.com/watch?v=UNZXyDuwWTU",
-      "details": "LoLzZz Gaming ke live stream pe ek aisa pal jahan streamer ke shabd garbad ho gaye aur viewers bhi confuse ho gaye. Aapko kya laga LoLzZz Gaming kya kehna chah rahe the? Comment mein apna verdict bata",
-      "channel": "network"
-    },
-    {
-      "key": "meta:20261123_mortal_awodyRnd6Eg_2447_bas-yahi-chahiye",
-      "slug": "20261123_mortal_awodyRnd6Eg_2447_bas-yahi-chahiye",
-      "title": "20261123_mortal_awodyRnd6Eg_2447_bas-yahi-chahiye",
-      "cta_keyword": "MEIN",
-      "primary_url": "https://www.youtube.com/watch?v=awodyRnd6Eg",
-      "details": "Mortal expresses intense desire for something in-game, repeatedly saying \"I want it,\" hinting at a crucial item or objective. Aapko gaming mein sabse zyada kya chahiye? Comments mein batao! Comment me",
-      "channel": "network"
-    },
-    {
-      "key": "meta:20261123_mortal_OSjNkqpT9Z0_1820_mortal-ka-chuk-chuk",
-      "slug": "20261123_mortal_OSjNkqpT9Z0_1820_mortal-ka-chuk-chuk",
-      "title": "20261123_mortal_OSjNkqpT9Z0_1820_mortal-ka-chuk-chuk",
-      "cta_keyword": "MEIN",
-      "primary_url": "https://www.youtube.com/watch?v=OSjNkqpT9Z0",
-      "details": "Mortal gets hilariously disoriented while playing GTA 6, repeating he's going to 'Chuk Chuk' and not feeling like he's in PUBG. Mortal ka yeh 'Chuk Chuk' moment aapko kaisa laga? Aapke saath bhi aisa ",
-      "channel": "network"
-    },
-    {
-      "key": "meta:20261123_payalgaming_5fm_YlabfEk_1766_payal-gaming-live-mo",
-      "slug": "20261123_payalgaming_5fm_YlabfEk_1766_payal-gaming-live-mo",
-      "title": "20261123_payalgaming_5fm_YlabfEk_1766_payal-gaming-live-mo",
-      "cta_keyword": "MEIN",
-      "primary_url": "https://www.youtube.com/watch?v=5fm_YlabfEk",
-      "details": "Payal Gaming ke live stream ka sabse crazy viral moment breakdown. Kya aapne ye live dekha tha? Comment mein apna verdict batao! ━━━━━━━━━━━━━━━━━━━━━━━━━━━━ Original Stream / Video Credit: Creator: P",
-      "channel": "network"
-    },
-    {
-      "key": "meta:20261125_carryislive_Ld-54VU53OU_3352_main-nahi-jaunga",
-      "slug": "20261125_carryislive_Ld-54VU53OU_3352_main-nahi-jaunga",
-      "title": "20261125_carryislive_Ld-54VU53OU_3352_main-nahi-jaunga",
-      "cta_keyword": "MEIN",
-      "primary_url": "https://www.youtube.com/watch?v=Ld-54VU53OU",
-      "details": "Carry's character defiantly refuses to leave, expressing frustration at not being able to do what he wants. Kabhi aap bhi Carry jaise stubborn hue ho? Batao comments mein! Comment mein apna verdict ba",
-      "channel": "network"
-    },
-    {
-      "key": "meta:20261125_carryislive_Ld-54VU53OU_6890_going-back-purana-py",
-      "slug": "20261125_carryislive_Ld-54VU53OU_6890_going-back-purana-py",
-      "title": "20261125_carryislive_Ld-54VU53OU_6890_going-back-purana-py",
-      "cta_keyword": "MEIN",
-      "primary_url": "https://www.youtube.com/watch?v=Ld-54VU53OU",
-      "details": "Carry hilariously loses his cool trying to locate his in-game laptop and collectible cards. What's the funniest thing you've forgotten in a game? Comment mein apna verdict batao! ━━━━━━━━━━━━━━━━━━━━━",
-      "channel": "network"
-    },
-    {
-      "key": "meta:20261125_carryislive_Ld-54VU53OU_7322_carry-ka-niklo",
-      "slug": "20261125_carryislive_Ld-54VU53OU_7322_carry-ka-niklo",
-      "title": "20261125_carryislive_Ld-54VU53OU_7322_carry-ka-niklo",
-      "cta_keyword": "MEIN",
-      "primary_url": "https://www.youtube.com/watch?v=Ld-54VU53OU",
-      "details": "Carry apne dost Abhishek se poochkar kahin jaana chahte hain, jo unke \"purane pyaar\" se jud sakta hai. Aapko kya lagta hai, Carry kahan jaa rahe hain? Comment mein apna verdict batao! ━━━━━━━━━━━━━━━━",
-      "channel": "network"
-    },
-    {
-      "key": "meta:20261125_carryislive_rvY2pK7ZI0w_303_carryminati-plays-gt",
-      "slug": "20261125_carryislive_rvY2pK7ZI0w_303_carryminati-plays-gt",
-      "title": "20261125_carryislive_rvY2pK7ZI0w_303_carryminati-plays-gt",
-      "cta_keyword": "MEIN",
-      "primary_url": "https://www.youtube.com/watch?v=rvY2pK7ZI0w",
-      "details": "Carry's first time driving in GTA 6 unleashes pure, hilarious chaos you won't want to miss. Carry ki driving skills pe kya bolna hai? Comment mein apna verdict batao! ━━━━━━━━━━━━━━━━━━━━━━━━━━━━ Orig",
-      "channel": "network"
-    },
-    {
-      "key": "meta:20261125_jonathan_iOP5J681W6k_12217_kuch-samajh-aaya",
-      "slug": "20261125_jonathan_iOP5J681W6k_12217_kuch-samajh-aaya",
-      "title": "20261125_jonathan_iOP5J681W6k_12217_kuch-samajh-aaya",
-      "cta_keyword": "MEIN",
-      "primary_url": "https://www.youtube.com/watch?v=iOP5J681W6k",
-      "details": "Jonathan Gaming ke livestream par ek ajeeb audio glitch ne sabko confuse kar diya, samajh nahi aaya kya bola. Jonathan bhai ne kya bola? Aapko kuch samajh aaya? Comment mein apna verdict batao! ━━━━━━",
-      "channel": "network"
-    },
-    {
-      "key": "meta:20261125_jonathan_iOP5J681W6k_5595_jonathan-gaming-live",
-      "slug": "20261125_jonathan_iOP5J681W6k_5595_jonathan-gaming-live",
-      "title": "20261125_jonathan_iOP5J681W6k_5595_jonathan-gaming-live",
-      "cta_keyword": "MEIN",
-      "primary_url": "https://www.youtube.com/watch?v=iOP5J681W6k",
-      "details": "Jonathan Gaming ke live stream ka sabse crazy viral moment breakdown. Kya aapne ye live dekha tha? Comment mein apna verdict batao! ━━━━━━━━━━━━━━━━━━━━━━━━━━━━ Original Stream / Video Credit: Creator",
-      "channel": "network"
-    },
-    {
-      "key": "meta:20261125_liveinsaan_QjbepgVChIA_6562_gta-welcome-vice-cit",
-      "slug": "20261125_liveinsaan_QjbepgVChIA_6562_gta-welcome-vice-cit",
-      "title": "20261125_liveinsaan_QjbepgVChIA_6562_gta-welcome-vice-cit",
-      "cta_keyword": "MEIN",
-      "primary_url": "https://www.youtube.com/watch?v=QjbepgVChIA",
-      "details": "A casual conversation takes a wild turn when a shocking secret about an ex-girlfriend in prison is revealed. Would you date someone with a convict ex? 🤔 Comment mein apna verdict batao! ━━━━━━━━━━━━━━",
-      "channel": "network"
-    },
-    {
-      "key": "meta:20261125_liveinsaan_VxChUHDOOqg_12043_joie-cofone-kaun",
-      "slug": "20261125_liveinsaan_VxChUHDOOqg_12043_joie-cofone-kaun",
-      "title": "20261125_liveinsaan_VxChUHDOOqg_12043_joie-cofone-kaun",
-      "cta_keyword": "MEIN",
-      "primary_url": "https://www.youtube.com/watch?v=VxChUHDOOqg",
-      "details": "Live Insaan GTA 6 mein kuch ajeeb words bolte hue dikhe, jisse viewers confuse ho gaye. Tumhe kya lagta hai, Live Insaan ne actually kya bolne ki koshish ki? Comment mein apna verdict batao! ━━━━━━━━━",
-      "channel": "network"
-    },
-    {
-      "key": "meta:20261125_liveinsaan_VxChUHDOOqg_12698_gta-back-vice-city",
-      "slug": "20261125_liveinsaan_VxChUHDOOqg_12698_gta-back-vice-city",
-      "title": "20261125_liveinsaan_VxChUHDOOqg_12698_gta-back-vice-city",
-      "cta_keyword": "MEIN",
-      "primary_url": "https://www.youtube.com/watch?v=VxChUHDOOqg",
-      "details": "Live Insaan's character perfectly captures the relatable feeling of extreme boredom and wanting to quit everything. Kabhi itna bore huye ho? Tell us! 👇 Comment mein apna verdict batao! ━━━━━━━━━━━━━━━",
-      "channel": "network"
-    },
-    {
-      "key": "meta:20261125_liveinsaan_VxChUHDOOqg_5516_khata-kaha-khulega",
-      "slug": "20261125_liveinsaan_VxChUHDOOqg_5516_khata-kaha-khulega",
-      "title": "20261125_liveinsaan_VxChUHDOOqg_5516_khata-kaha-khulega",
-      "cta_keyword": "MEIN",
-      "primary_url": "https://www.youtube.com/watch?v=VxChUHDOOqg",
-      "details": "Live Insaan gaming session mein account banane ki baat karta hai, aur use 'back' mein le jaane ki baat hoti hai. Aapko kya lagta hai, Live Insaan ka ye kaun sa naya account banega? Batayein comments m",
-      "channel": "network"
-    },
-    {
-      "key": "meta:20261125_lolzzz_UNZXyDuwWTU_13548_yeh-kya-bola",
-      "slug": "20261125_lolzzz_UNZXyDuwWTU_13548_yeh-kya-bola",
-      "title": "20261125_lolzzz_UNZXyDuwWTU_13548_yeh-kya-bola",
-      "cta_keyword": "MEIN",
-      "primary_url": "https://www.youtube.com/watch?v=UNZXyDuwWTU",
-      "details": "LoLzZz Gaming ke livestream par ek ajeeb moment, jahaan unki awwaz garbad ho gayi, par reaction dekhne layak tha. Aapko kya lagta hai LoLzZz Gaming ne is clip mein kya bola hoga? Comment mein apna ver",
-      "channel": "network"
-    },
-    {
-      "key": "meta:20261125_lolzzz_UNZXyDuwWTU_8785_80k-uc-bentley-kya-h",
-      "slug": "20261125_lolzzz_UNZXyDuwWTU_8785_80k-uc-bentley-kya-h",
-      "title": "20261125_lolzzz_UNZXyDuwWTU_8785_80k-uc-bentley-kya-h",
-      "cta_keyword": "MEIN",
-      "primary_url": "https://www.youtube.com/watch?v=UNZXyDuwWTU",
-      "details": "LoLzZz Gaming tries his luck opening an 80,000 UC Bentley car in-game, leading to a suspenseful and high-stakes moment. Aapko kya lagta hai, itne expensive in-game items par kitna kharch karna sahi ha",
-      "channel": "network"
-    },
-    {
-      "key": "meta:20261125_ludwig_9zTdvxXhgb4_3233_beating-gta-right-no",
-      "slug": "20261125_ludwig_9zTdvxXhgb4_3233_beating-gta-right-no",
-      "title": "20261125_ludwig_9zTdvxXhgb4_3233_beating-gta-right-no",
-      "cta_keyword": "MEIN",
-      "primary_url": "https://www.youtube.com/watch?v=9zTdvxXhgb4",
-      "details": "Ludwig and his guest drop a bombshell about Call of Duty 4's surprising development history. Did you know CoD 4 was a Quake mod? Comment mein apna verdict batao! ━━━━━━━━━━━━━━━━━━━━━━━━━━━━ Original ",
-      "channel": "network"
-    },
-    {
-      "key": "meta:20261125_mortal_awodyRnd6Eg_3185_pubg-baklol-squad-al",
-      "slug": "20261125_mortal_awodyRnd6Eg_3185_pubg-baklol-squad-al",
-      "title": "20261125_mortal_awodyRnd6Eg_3185_pubg-baklol-squad-al",
-      "cta_keyword": "MEIN",
-      "primary_url": "https://www.youtube.com/watch?v=awodyRnd6Eg",
-      "details": "Mortal's squad has a hilarious brain-fart moment, forgetting how to split items in the heat of battle. Ever had a brain-fart like this mid-game? 👇 Comment mein apna verdict batao! ━━━━━━━━━━━━━━━━━━━━",
-      "channel": "network"
-    },
-    {
-      "key": "meta:20261125_mortal_xOrfLHucg4I_3999_mortal-gta-6-khulasa",
-      "slug": "20261125_mortal_xOrfLHucg4I_3999_mortal-gta-6-khulasa",
-      "title": "20261125_mortal_xOrfLHucg4I_3999_mortal-gta-6-khulasa",
-      "cta_keyword": "MEIN",
-      "primary_url": "https://www.youtube.com/watch?v=xOrfLHucg4I",
-      "details": "Popular gamer Mortal shows an intense reaction while exploring something intriguing on the new GTA 6 Leonida map during his livestream. Aapko kya lagta hai Mortal GTA 6 ke kis moment pe itna excited h",
-      "channel": "network"
-    },
-    {
-      "key": "meta:20261125_mortal_xOrfLHucg4I_4163_exploring-only-leoni",
-      "slug": "20261125_mortal_xOrfLHucg4I_4163_exploring-only-leoni",
-      "title": "20261125_mortal_xOrfLHucg4I_4163_exploring-only-leoni",
-      "cta_keyword": "MEIN",
-      "primary_url": "https://www.youtube.com/watch?v=xOrfLHucg4I",
-      "details": "Mortal's mom gets emotional watching a clip, leading to an impromptu Goa trip discussion and a funny PS5 trick story. Mortal ki mom kyon royi? Goa plan final hai? Comment mein apna verdict batao! ━━━━",
-      "channel": "network"
-    },
-    {
-      "key": "meta:20261125_mortal_xOrfLHucg4I_8733_mortal-ki-mystery",
-      "slug": "20261125_mortal_xOrfLHucg4I_8733_mortal-ki-mystery",
-      "title": "20261125_mortal_xOrfLHucg4I_8733_mortal-ki-mystery",
-      "cta_keyword": "MEIN",
-      "primary_url": "https://www.youtube.com/watch?v=xOrfLHucg4I",
-      "details": "Mortal ka GTA 6 reaction itna wild tha ki A.I. bhi samajh nahi paya, par hype clear hai! Aapko kya lagta hai Mortal iss moment pe kya kehna chah rahe the? Comment mein apna verdict batao! ━━━━━━━━━━━━",
-      "channel": "network"
-    },
-    {
-      "key": "meta:20261125_payalgaming_5fm_YlabfEk_1766_birthday-stream-gami",
-      "slug": "20261125_payalgaming_5fm_YlabfEk_1766_birthday-stream-gami",
-      "title": "20261125_payalgaming_5fm_YlabfEk_1766_birthday-stream-gami",
-      "cta_keyword": "MEIN",
-      "primary_url": "https://www.youtube.com/watch?v=5fm_YlabfEk",
-      "details": "The squad celebrates Payal's birthday by cutting her cake... but they weren't even invited to the party! No invite, still cut the cake? What's your take? 🎂 Comment mein apna verdict batao! ━━━━━━━━━━━",
-      "channel": "network"
-    },
-    {
-      "key": "meta:20261125_payalgaming_62XGgTpst94_30578_gta-payal-gaming-ps5",
-      "slug": "20261125_payalgaming_62XGgTpst94_30578_gta-payal-gaming-ps5",
-      "title": "20261125_payalgaming_62XGgTpst94_30578_gta-payal-gaming-ps5",
-      "cta_keyword": "MEIN",
-      "primary_url": "https://www.youtube.com/watch?v=62XGgTpst94",
-      "details": "He went from having no money to living in Pagasi Tower—but how did he pull it off? Would you take that kind of job for the penthouse life? Comment mein apna verdict batao! ━━━━━━━━━━━━━━━━━━━━━━━━━━━━",
-      "channel": "network"
-    },
-    {
-      "key": "meta:20261125_rajshamani_8C32XBcvfh8_1058_what-its-really-like",
-      "slug": "20261125_rajshamani_8C32XBcvfh8_1058_what-its-really-like",
-      "title": "20261125_rajshamani_8C32XBcvfh8_1058_what-its-really-like",
-      "cta_keyword": "MEIN",
-      "primary_url": "https://www.youtube.com/watch?v=8C32XBcvfh8",
-      "details": "This clip exposes the horrifying global reality of modern slavery, where fake online job offers lead to seized passports and brutal forced labor. How can we protect people from these horrifying online",
       "channel": "network"
     }
   ]
