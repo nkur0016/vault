@@ -1,6 +1,8 @@
 {
-  "tunnel_url": "https://fairy-cards-scientist-wisconsin.trycloudflare.com",
+  "tunnel_url": "",
   "cloud_hub_url": "https://harmis-cloud-hub.nkur-harmis.workers.dev",
-  "updated_at": "2026-12-19T05:02:43.296465+00:00",
-  "updated_ist": "19 Dec 2026 10:32 AM IST"
+  "mode": "cloud_only",
+  "laptop_access": "disabled",
+  "updated_at": "2026-12-19T05:22:00Z",
+  "updated_ist": "19 Dec 2026 10:52 AM IST (Cloud-Only Mode)"
 }
